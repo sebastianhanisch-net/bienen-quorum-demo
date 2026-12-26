@@ -159,7 +159,7 @@ Gebaut mit Streamlit, Plotly und NumPy.
 * C. List, C. Elsholtz, T. D. Seeley: „Independence and interdependence in collective decision making: an agent-based model of nest-site choice by honeybee swarms“,
   Philosophical Transactions of the Royal Society B 364 (2009), 755–762 (gelesen, als Kopie des PDFs; die Modelleinzelheiten oben stehen dort).
 * T. Galla: „Independence and interdependence in the nest-site choice by honeybee swarms: agent-based models, analytical approaches and pattern formation“, arXiv:0909.1582 (gelesen).
-* T. D. Seeley, P. K. Visscher (2003): bei List u. a. als Beleg für die Entscheidung nach einem Quorum zitiert; nicht gelesen, die Angaben dazu sind nicht geprüft.
+* T. D. Seeley, P. K. Visscher: „Choosing a home: how the scouts in a honey bee swarm perceive the completion of their group decision making“, Behavioral Ecology and Sociobiology 54 (2003), 511–520; bei List u. a. als Beleg für die Entscheidung nach einem Quorum zitiert (Zusammenfassung und Diskussion gelesen).
 * K. M. Passino, T. D. Seeley: „Modeling and analysis of nest-site selection by honeybee swarms: the speed and accuracy trade-off“, Behavioral Ecology and Sociobiology 59 (2006), 427–442,
   doi 10.1007/s00265-005-0067-y (nur Titel und Angaben bekannt; **nicht gelesen**).
 

@@ -49,9 +49,22 @@ desto länger. Wer noch nichts weiß, folgt oft den Tänzen der anderen. Wann is
 für denselben Ort tanzen, gilt die Entscheidung als gefallen.** (Echte Bienen scheinen nach Seeley und Visscher (2003) ein Quorum am Nistplatz zu spüren, nicht an den Tänzen; mehr unten.) Diese Demo fragt: **Wie schnell und wie richtig entscheidet der Schwarm bei einem bestimmten Q,
 und lohnt das mehr als eine feste Frist mit derselben mittleren Dauer?**
 
-Weiter unten: **Messreihen über viele Läufe** (🔬), **🚧 Wo die Annahmen enden** und **📐 Mathematische Formulierung**.
+Wer zuerst ohne Fachwörter lesen will, öffnet **💬 In einfachen Worten**. Weiter unten: **Messreihen über viele Läufe** (🔬), **🚧 Wo die Annahmen enden** und **📐 Mathematische Formulierung**.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/bienen-quorum-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Bienenschwarm sucht eine neue Wohnung. Kundschafterinnen finden Orte und tanzen für sie, je besser der Ort, desto länger. Wer noch nichts weiß, folgt oft den Tänzen. Die Demo nimmt an: Sobald genug Kundschafterinnen **für denselben Ort** tanzen, ist entschieden. Diese Mindestzahl heißt Quorum.
+
+Ein kleines Quorum ist schnell, aber oft falsch, ein großes meist genauer und langsamer. Meist ist das Quorum besser als eine feste Frist mit derselben Dauer, aber nicht immer. Es ist ein Modell, und das Zählen der Tänze ist eine Vereinfachung.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/bienen-quorum-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 
 with st.expander("So funktioniert das Modell", expanded=True):
     st.markdown(
@@ -238,6 +251,7 @@ st.markdown(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/bienen-quorum-erklaert.json, nicht von Hand ändern)
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben sind $n$ Kundschafterinnen und $k$ Orte mit Güten $q_1,\dots,q_k$; gesucht ist, wann $Q$ Tänzerinnen für denselben Ort tanzen und ob das der beste Ort ist.
@@ -252,6 +266,12 @@ with st.expander("📐 Mathematische Formulierung"):
 | $\sigma$ | Ungenauigkeit der Dauer |
 | $Q$ | Quorum |
 
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/bienen-quorum-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
+    st.markdown(
+        r"""
 **Wahl.** Wer zur Zeit $t$ nicht tanzt (und frei ist), wählt zur Zeit $t+1$ den Ort $j$ mit der Wahrscheinlichkeit
 $p_j = (1-\lambda)\,\pi_j + \lambda\, f_j(t)$ (wählt $j = 0$, passiert nichts).
 
